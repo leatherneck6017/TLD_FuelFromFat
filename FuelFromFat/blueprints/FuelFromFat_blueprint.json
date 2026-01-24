@@ -1,0 +1,18 @@
+{
+    "Name": "Fuel From Fat",
+    "RequiredGear":[{"Item":"GEAR_AnimalFat","Count":1,"Quantity":1,"Units":"Kilograms"}],
+	"RequiredLiquid": [{"Liquid":"LIQUID_CookingOil","VolumeInLitres":0.1}],
+    "KeroseneLitersRequired": 0,
+    "GunpowderRequired": 0,
+    "RequiredTool": "GEAR_RecycledCan",
+    "OptionalTools": [],
+    "RequiredCraftingLocation": "Fire",
+    "RequiresLitFire": false,
+    "RequiresLight": false,
+    "CraftedResult": "GEAR_LampFuelFull",
+    "CraftedResultCount": 1,
+    "DurationMinutes": 60,
+    "CraftingAudio": "Play_CookSoup",
+    "AppliedSkill" : "None",
+    "ImprovedSkill" : "None"
+}
